@@ -69,14 +69,14 @@ export default function Hero() {
           >
             <a
               href="#contato"
-              className="group gradient-bg text-white font-semibold px-8 py-4 rounded-full inline-flex items-center gap-2 hover:opacity-90 transition-all duration-300 hover:scale-105 hover:shadow-2xl cursor-pointer text-sm"
+              className="group gradient-bg text-white font-semibold px-8 py-4 rounded-none inline-flex items-center gap-2 hover:opacity-90 transition-all duration-300 hover:scale-105 hover:shadow-2xl cursor-pointer text-sm"
             >
               Iniciar Projeto
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </a>
             <a
               href="#portfolio"
-              className="text-sm font-medium text-white border border-white/20 hover:border-white/40 hover:bg-white/10 backdrop-blur-sm px-6 py-4 rounded-full transition-all duration-300 cursor-pointer"
+              className="text-sm font-medium text-white border border-white/20 hover:border-white/40 hover:bg-white/10 backdrop-blur-sm px-6 py-4 rounded-none transition-all duration-300 cursor-pointer"
             >
               Ver cases
             </a>

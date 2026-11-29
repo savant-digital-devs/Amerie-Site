@@ -66,7 +66,7 @@ export default function Navbar() {
           <div className="flex items-center gap-3 justify-self-end">
             <Link
               to="/contato"
-              className="hidden lg:inline-flex gradient-bg text-white text-sm font-medium px-6 py-2.5 rounded-full hover:opacity-90 transition-all duration-300 hover:scale-105 cursor-pointer"
+              className="hidden lg:inline-flex gradient-bg text-white text-sm font-medium px-6 py-2.5 rounded-none hover:opacity-90 transition-all duration-300 hover:scale-105 cursor-pointer"
             >
               Fale Conosco
             </Link>
@@ -99,7 +99,7 @@ export default function Navbar() {
           <Link
             to="/contato"
             onClick={() => setMobileOpen(false)}
-            className="mt-2 gradient-bg text-white text-sm font-medium px-6 py-3 rounded-full text-center"
+            className="mt-2 gradient-bg text-white text-sm font-medium px-6 py-3 rounded-none text-center"
           >
             Fale Conosco
           </Link>

@@ -35,7 +35,7 @@ export default function AboutPage() {
       {/* hero */}
       <section className="pt-36 pb-12 lg:pt-44 lg:pb-16 max-w-7xl mx-auto px-6 lg:px-8 text-center">
         <Reveal>
-          <span className="inline-block text-xs font-medium tracking-[0.2em] uppercase border border-border px-3 py-1 rounded-full text-muted-foreground mb-6">
+          <span className="inline-block text-xs font-medium tracking-[0.2em] uppercase border border-border px-3 py-1 rounded-none text-muted-foreground mb-6">
             Quem somos
           </span>
           <h1 className="text-4xl lg:text-6xl font-heading font-black text-foreground leading-tight max-w-3xl mx-auto">
@@ -101,7 +101,7 @@ export default function AboutPage() {
             <button
               key={tab.key}
               onClick={() => setActiveTab(i)}
-              className={`px-5 py-2.5 rounded-full text-sm font-medium transition-all duration-300 cursor-pointer ${
+              className={`px-5 py-2.5 rounded-none text-sm font-medium transition-all duration-300 cursor-pointer ${
                 activeTab === i
                   ? 'gradient-bg text-white'
                   : 'text-muted-foreground hover:text-foreground bg-muted'
@@ -127,7 +127,7 @@ export default function AboutPage() {
                   {MISSION_TABS[activeTab].values!.map((v) => (
                     <span
                       key={v}
-                      className="gradient-bg text-white text-sm font-medium px-5 py-2.5 rounded-full"
+                      className="gradient-bg text-white text-sm font-medium px-5 py-2.5 rounded-none"
                     >
                       {v}
                     </span>
@@ -159,7 +159,7 @@ export default function AboutPage() {
             {FOUNDERS.map((founder, i) => (
               <Reveal key={founder.name} delay={i * 0.1}>
                 <div className="bg-background rounded-3xl border border-border p-8 h-full flex flex-col">
-                  <div className="w-16 h-16 rounded-full gradient-bg flex items-center justify-center text-white font-heading font-bold text-lg shrink-0">
+                  <div className="w-16 h-16 rounded-none gradient-bg flex items-center justify-center text-white font-heading font-bold text-lg shrink-0">
                     {initials(founder.name)}
                   </div>
                   <h3 className="mt-6 text-lg font-heading font-bold text-foreground">{founder.name}</h3>

@@ -99,7 +99,7 @@ export default function ContactPage() {
                 href="https://api.whatsapp.com/send/?phone=5571999423804&text&type=phone_number&app_absent=0"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-3 mt-10 px-8 py-4 rounded-full bg-[#25D366] text-white font-medium hover:bg-[#20bd5a] transition-all duration-300 hover:scale-105 cursor-pointer"
+                className="inline-flex items-center gap-3 mt-10 px-8 py-4 rounded-none bg-[#25D366] text-white font-medium hover:bg-[#20bd5a] transition-all duration-300 hover:scale-105 cursor-pointer"
               >
                 <WhatsAppIcon className="w-5 h-5" />
                 Fale pelo WhatsApp

@@ -5,9 +5,9 @@ import { PORTFOLIO } from '../data/content'
 
 export default function Portfolio() {
   return (
-    <section id="portfolio" className="py-24 lg:py-32 bg-background">
-      <div className="max-w-7xl mx-auto px-6 lg:px-8">
-        <Reveal className="mb-14 text-center">
+    <section id="portfolio" className="pt-24 lg:pt-32 bg-background">
+      <div>
+        <Reveal className="mb-14 text-center max-w-7xl mx-auto px-6 lg:px-8">
           <span className="text-xs font-medium text-muted-foreground tracking-[0.2em] uppercase">
             Portfólio
           </span>
@@ -24,7 +24,7 @@ export default function Portfolio() {
             ao lado e abria um buraco embaixo dele — era isso que "quebrava" a
             galeria. Agora todos os cards de uma linha têm a mesma altura e a
             imagem preenche com object-cover. */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 auto-rows-[260px] sm:auto-rows-[280px] lg:auto-rows-[320px] gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 auto-rows-[260px] sm:auto-rows-[280px] lg:auto-rows-[360px] gap-0">
           {PORTFOLIO.map((item, i) => (
             <Reveal
               key={item.title}
@@ -49,7 +49,7 @@ export default function Portfolio() {
                     <h3 className="text-base font-semibold text-white mt-0.5">{item.title}</h3>
                   </div>
                 </div>
-                <div className="absolute top-4 right-4 w-8 h-8 rounded-full bg-white/0 group-hover:bg-white/20 backdrop-blur-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-400">
+                <div className="absolute top-4 right-4 w-8 h-8 rounded-none bg-white/0 group-hover:bg-white/20 backdrop-blur-sm flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-400">
                   <ExternalLink className="w-3.5 h-3.5 text-white" />
                 </div>
               </Link>

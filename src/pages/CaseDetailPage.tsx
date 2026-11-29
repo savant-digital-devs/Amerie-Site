@@ -135,7 +135,7 @@ export default function CaseDetailPage() {
 
       {/* galeria */}
       {demaisImagens.length > 0 && (
-        <section className="max-w-7xl mx-auto px-6 lg:px-8 py-16 lg:py-24 grid md:grid-cols-2 gap-6">
+        <section className="py-16 lg:py-24 grid md:grid-cols-2 gap-0">
           {demaisImagens.map((g, i) => (
             <Reveal key={g.src} delay={i * 0.08}>
               <img src={g.src} alt={g.alt} loading="lazy" className="w-full aspect-square object-cover rounded-3xl bg-secondary" />
@@ -167,7 +167,7 @@ export default function CaseDetailPage() {
             </h2>
             <Link
               to="/contato"
-              className="mt-8 inline-flex items-center gap-2 gradient-bg text-white font-medium px-8 py-4 rounded-full hover:opacity-90 transition-all duration-300 hover:scale-105 cursor-pointer"
+              className="mt-8 inline-flex items-center gap-2 gradient-bg text-white font-medium px-8 py-4 rounded-none hover:opacity-90 transition-all duration-300 hover:scale-105 cursor-pointer"
             >
               Quero um case assim para minha marca
               <ArrowUpRight className="w-4 h-4" />

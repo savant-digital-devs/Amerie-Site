@@ -42,7 +42,7 @@ export default function WhatWeDoPage() {
                     <div className="w-20 h-20 rounded-2xl gradient-bg flex items-center justify-center">
                       <item.icon className="w-9 h-9 text-white" strokeWidth={1.5} />
                     </div>
-                    <div className="absolute top-5 right-5 flex items-center gap-2 text-[11px] font-medium text-muted-foreground border border-border rounded-full px-3 py-1.5 bg-background/70 backdrop-blur-sm">
+                    <div className="absolute top-5 right-5 flex items-center gap-2 text-[11px] font-medium text-muted-foreground border border-border rounded-none px-3 py-1.5 bg-background/70 backdrop-blur-sm">
                       <ImageIcon className="w-3.5 h-3.5" />
                       Imagem em breve
                     </div>
@@ -57,7 +57,7 @@ export default function WhatWeDoPage() {
 
                     <button
                       onClick={() => setActiveService(item.title)}
-                      className="mt-7 inline-flex items-center gap-2 gradient-bg text-white font-medium text-sm px-6 py-3 rounded-full hover:opacity-90 hover:scale-105 transition-all duration-300 cursor-pointer"
+                      className="mt-7 inline-flex items-center gap-2 gradient-bg text-white font-medium text-sm px-6 py-3 rounded-none hover:opacity-90 hover:scale-105 transition-all duration-300 cursor-pointer"
                     >
                       Quero saber mais
                       <ArrowRight className="w-4 h-4" />

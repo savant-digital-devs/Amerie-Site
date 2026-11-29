@@ -65,7 +65,7 @@ export default function ContactModal({ open, onClose, context }: ContactModalPro
         <button
           onClick={onClose}
           aria-label="Fechar"
-          className="absolute top-5 right-5 w-9 h-9 rounded-full flex items-center justify-center text-muted-foreground hover:text-foreground hover:bg-muted transition-colors cursor-pointer"
+          className="absolute top-5 right-5 w-9 h-9 rounded-none flex items-center justify-center text-muted-foreground hover:text-foreground hover:bg-muted transition-colors cursor-pointer"
         >
           <X className="w-4.5 h-4.5" />
         </button>

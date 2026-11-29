@@ -37,13 +37,13 @@ export default function CasesPage() {
 
       {/* cases — cards verticais; a descrição aparece no hover.
           Em touch (sem hover) a descrição fica sempre visível. */}
-      <section className="max-w-7xl mx-auto px-6 lg:px-8 pb-24 lg:pb-32">
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <section>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-0">
           {CASES.map((item, i) => (
             <Reveal key={item.slug} delay={i * 0.08}>
               <Link
                 to={`/cases/${item.slug}`}
-                className="group relative block aspect-[3/4] overflow-hidden rounded-2xl cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+                className="group relative block aspect-[3/4] overflow-hidden rounded-2xl cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-white"
                 style={{ background: item.placeholderBg }}
               >
                 <img

@@ -9,7 +9,7 @@ export default function About() {
         {/* Estratégia Digital */}
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center py-20 lg:py-28 border-b border-border">
           <Reveal direction="left">
-            <span className="inline-block text-xs font-medium tracking-[0.2em] uppercase border border-border px-3 py-1 rounded-full text-muted-foreground mb-6">
+            <span className="inline-block text-xs font-medium tracking-[0.2em] uppercase border border-border px-3 py-1 rounded-none text-muted-foreground mb-6">
               Estratégia Digital
             </span>
             <h2 className="text-3xl lg:text-4xl font-heading font-black text-foreground leading-tight mb-6">
