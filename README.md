@@ -171,6 +171,8 @@ O `vercel.json` redireciona todas as rotas para o `index.html`, o que permite ab
 
 - **Mídia do hero e da home:** o vídeo do hero, o favicon e algumas imagens ainda são carregados de uma CDN externa (`media.base44.com`). Devem ser trazidos para `public/` antes de o site ir para produção definitiva.
 - **Imagens dos cases:** os arquivos em `public/cases/` são mockups em SVG, à espera das peças reais de cada cliente.
+- **Conteúdo dos cases:** tudo o que está marcado com `// MOCK` em `src/data/cases.tsx` é texto provisório e precisa ser validado pela Ameriê antes de publicar. Resultados com `ilustrativo: true` aparecem com asterisco e a nota de números em validação. O depoimento só aparece quando houver um real cadastrado.
+- **Versão fluida:** a variação com cantos quadrados e trabalhos lado a lado, sem espaçamento, está na branch `feat/versao-fluida`, aguardando a escolha entre as duas versões.
 - **Arquivos de marca:** `amerie-logo.svg` e `amerie-cursor.svg` ainda não estão em `public/brand/`; até lá o site usa o fallback.
 - **Newsletter:** o cadastro no rodapé está desativado temporariamente.
 
